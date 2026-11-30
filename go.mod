@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/IOTechSystems/go-mod-central-ext/v4 v4.0.120
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/edgexfoundry/go-mod-core-contracts/v4 v4.1.0-dev.54
 	github.com/edgexfoundry/go-mod-messaging/v4 v4.0.0-dev.21
 	github.com/google/uuid v1.6.0
